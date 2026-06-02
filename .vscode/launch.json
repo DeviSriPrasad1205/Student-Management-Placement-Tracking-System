@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run MySQLTest",
+      "request": "launch",
+      "mainClass": "MySQLTest",
+      "vmArgs": "-cp lib/mysql-connector-j-9.3.0.jar"
+    }
+  ]
+}
